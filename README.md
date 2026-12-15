@@ -4,11 +4,11 @@
 An Android calculator you can talk to, in Bangla and English. Made by nSedo.
 
 ## ডাউনলোড / Download
-[nSedo Voice Calculator v1.0.0 (APK) ডাউনলোড করুন](https://github.com/robinwebc/nsedo-voice-calculator-releases/releases/download/v1.0.0/nSedo-Voice-Calculator-v1.0.0.apk)
+[nSedo Voice Calculator v1.0.1 (APK) ডাউনলোড করুন](https://github.com/robinwebc/nsedo-voice-calculator-releases/releases/download/v1.0.1/nSedo-Voice-Calculator-v1.0.1.apk)
 
-Android 7.0 বা তার পরের সংস্করণ লাগবে। / Needs Android 7.0 or newer.
+Android 7.0 বা তার পরের সংস্করণ লাগবে। আগের সংস্করণের ওপরেই ইনস্টল হবে। / Needs Android 7.0 or newer. Installs over the previous version.
 
-SHA-256: `3cf221bb459ecc9482db28f6ad6f223e7cd5b4e49ac1d168af9d8b70165deae3`
+SHA-256: `5d16b9a9439b81cef3f6f7dbd2802cdf226b10494f0439ea5aa29ab7fdd8e900`
 
 ---
 
@@ -32,6 +32,7 @@ SHA-256: `3cf221bb459ecc9482db28f6ad6f223e7cd5b4e49ac1d168af9d8b70165deae3`
 - উপরের "অটো / বাংলা / EN" চাপলে ভয়েসের ভাষা বদলায়। সেটিংসে আছে: ফল জোরে পড়ে শোনানো, বাংলা সংখ্যা (১২৩), অফলাইন শনাক্তকরণ, থিম (হালকা/গাঢ়), অ্যাপের ভাষা।
 
 ### জরুরি তথ্য
+- ভয়েস চালু না হলে অ্যাপে একটি সাহায্য কার্ড আসবে: আবার চেষ্টা, একবার বলুন, ইংরেজিতে চালান, ভয়েস সেটিংস, আর বাংলা অফলাইন প্যাক নামানোর ধাপ।
 - ভয়েস শনাক্ত করে ফোনের নিজস্ব ভয়েস সার্ভিস (সাধারণত Google অ্যাপ)। ফোনে বাংলা অফলাইন ভাষা প্যাক থাকলে ইন্টারনেট ছাড়াও চলে।
 - অ্যাপের একমাত্র অনুমতি মাইক্রোফোন। ইন্টারনেট অনুমতি নেই, কোনো রেকর্ডিং রাখা হয় না।
 - অ্যাপ থেকে বের হলে শোনা বন্ধ হয়ে যায়।
@@ -58,6 +59,7 @@ SHA-256: `3cf221bb459ecc9482db28f6ad6f223e7cd5b4e49ac1d168af9d8b70165deae3`
 - Tap "Auto / বাংলা / EN" at the top to change the voice language. Settings has read-aloud, Bangla digits, offline recognition, theme (light/dark) and app language.
 
 ### Good to know
+- If voice can't start, the app shows a help card: try again, speak once, use English, voice settings, and steps to download the Bangla offline pack.
 - Speech is recognised by your phone's own voice service (usually the Google app). With an offline language pack it works without internet.
 - The only permission is the microphone. There is no internet permission, and no recordings are kept.
 - Listening stops when you leave the app.
